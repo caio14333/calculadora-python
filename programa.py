@@ -1,8 +1,8 @@
 from operacoes import *
 import emoji
 
+
 def menu():
-    print("\nCalculadora Python")
     print("1 - Soma")
     print("2 - Subtração")
     print("3 - Multiplicação")
@@ -16,30 +16,24 @@ while True:
     if escolha == '0':
         print(emoji.emojize("Saindo do programa... Até logo!:thumbs_up:"))
         break
-
-    if escolha not in ['1', '2', '3', '4']:
-        print(emoji.emojize("Opção inválida, tente novamente.:sad_but_relieved_face: "))
-        continue
-
-    try:
-        num1 = float(input("Digite o primeiro número: "))
-        num2 = float(input("Digite o segundo número: "))
-    except ValueError:
-        print("Erro: Por favor, digite um número válido.")
-        continue
-
-    if escolha == '1':
+    elif escolha == "1":
+        num1 = float(input("Digite o 1° número: "))
+        num2 = float(input("Digite o 2° número: "))
         resultado = soma(num1, num2)
-    elif escolha == '2':
+        print(emoji.emojize(f"O resultado do calculo é: {resultado}		:alien_monster:"))
+        
+    elif escolha == "2":
+        num1 = float(input("Digite o 1° número: "))
+        num2 = float(input("Digite o 2° número: "))
         resultado = subtracao(num1, num2)
-    elif escolha == '3':
+        print(emoji.emojize(f"O resultado do calculo é: {resultado}		:alien_monster:"))
+    elif escolha == "3":
+        num1 = float(input("Digite o 1° número: "))
+        num2 = float(input("Digite o 2° número: "))
         resultado = multiplicacao(num1, num2)
-    elif escolha == '4':
+        print(emoji.emojize(f"O resultado do calculo é: {resultado}		:alien_monster:"))
+    elif escolha == "4":
+        num1 = float(input("Digite o 1° número: "))
+        num2 = float(input("Digite o 2° número: "))
         resultado = divisao(num1, num2)
-
-    print(f"Resultado: {resultado}")
-
-    continuar = input("Deseja realizar outra operação? (s/n): ").lower()
-    if continuar != 's':
-        print("Encerrando o programa. Até a próxima!")
-        break
+        print(f"O resultado do calculo é: {resultado}")
